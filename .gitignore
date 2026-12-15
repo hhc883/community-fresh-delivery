@@ -57,3 +57,6 @@ backEnd/Web/nginx-1.20.2/temp/
 backEnd/Web/nginx-1.20.2/logs/
 backEnd/Web/nginx-1.20.2/html/sky_backup/
 backEnd/graphify-out/
+
+# ==================== 本地 AI 助手工作区 ====================
+.workbuddy-ai/
